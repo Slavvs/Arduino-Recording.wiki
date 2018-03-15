@@ -1,0 +1,5 @@
+# Recording and Playing Sound with the Arduino
+
+The Arduino is not normally equipped to handle audio processing on its own. It lacks the memory capacity to hold any sort of audio file, and while it can simulate analog values with Pulse Width Modulation, which works fine for simple tones, it is difficult to reconstruct more complex analog signals made up of multiple frequencies using PWN. 
+
+My goal with this project was to turn an Arduino into a functioning audio processing device. One that could both record sound and play it back to you later. I did this using the [TMRpcm library](https://github.com/TMRh20/TMRpcm) for audio processing on both the input and output sides and a microSD card for additional storage space. Since the TMRpcm library saves the audio as a .wav file you can even remove the SD card and play your recorded sound on another device.
